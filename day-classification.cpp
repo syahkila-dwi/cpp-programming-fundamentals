@@ -12,7 +12,6 @@ int main() {
     if (hari<1||hari>7){
     	cout<<"Hari tidak valid"<<endl;
 	} else {
-		
 		switch(hari){
 			case 1: NamaHari = "Senin"; break;
 			case 2: NamaHari = "Selasa"; break;
